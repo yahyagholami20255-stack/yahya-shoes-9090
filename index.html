@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تولیدی کتونی غلامی - تولید و فروش کفش و کتونی اسپرت و رسمی">
+    <meta name="keywords" content="کتونی, کفش, تولیدی کتونی, کتونی غلامی, کفش اسپرت">
+    <title>تولیدی کتونی غلامی</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            background: #f5f7fa;
+            color: #1a1a1a;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+            color: white;
+            padding: 50px 20px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        /* Main Card */
+        .main-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            margin: -30px auto 40px;
+            padding: 40px 30px;
+            max-width: 860px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1e3a5f;
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title span {
+            font-size: 1.5rem;
+        }
+
+        /* Greeting */
+        .greeting {
+            background: #ebf4ff;
+            border-right: 4px solid #2c5282;
+            padding: 18px 22px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            color: #2d3748;
+        }
+
+        /* Contact Info */
+        .info-list {
+            list-style: none;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 16px 0;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+        }
+
+        .info-icon {
+            background: #ebf4ff;
+            color: #2c5282;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .info-content h3 {
+            font-size: 0.95rem;
+            color: #718096;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+
+        .info-content p, .info-content a {
+            font-size: 1.05rem;
+            color: #1a202c;
+            text-decoration: none;
+            font-weight: 500;
+            word-break: break-word;
+        }
+
+        .info-content a:hover {
+            color: #2c5282;
+        }
+
+        /* Phone Button */
+        .phone-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #2c5282;
+            color: white !important;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .phone-btn:hover {
+            background: #1e3a5f;
+            transform: translateY(-2px);
+        }
+
+        /* Rubika Button */
+        .rubika-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #00a884;
+            color: white !important;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 12px;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .rubika-btn:hover {
+            background: #008f72;
+            transform: translateY(-2px);
+        }
+
+        /* Address Box */
+        .address-box {
+            background: #f7fafc;
+            border-radius: 12px;
+            padding: 20px;
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: #2d3748;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.7rem;
+            }
+
+            .main-card {
+                padding: 28px 20px;
+                margin: -25px 12px 30px;
+            }
+
+            .phone-btn, .rubika-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>تولیدی کتونی غلامی</h1>
+            <p>تولید و فروش انواع کفش و کتونی</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-card">
+
+            <!-- Greeting -->
+            <div class="section">
+                <div class="greeting">
+                    سلام وقت بخیر 👋<br>
+                    به تولیدی کتونی غلامی خوش آمدید.
+                </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span>📞</span>
+                    تماس با ما
+                </h2>
+                <ul class="info-list">
+                    <li class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div class="info-content">
+                            <h3>شماره تماس</h3>
+                            <p>
+                                <a href="tel:09923121289">۰۹۹۲۳۱۲۱۲۸۹</a>
+                            </p>
+                            <a href="tel:09923121289" class="phone-btn">
+                                📞 تماس بگیرید
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span>📍</span>
+                    آدرس
+                </h2>
+                <div class="address-box">
+                    پاسگاه نعمت‌آباد<br>
+                    خیابان زمزم<br>
+                    خیابان تقوا<br>
+                    خیابان متین<br>
+                    پلاک ۱۰۵<br>
+                    <strong>در پارکینگ</strong>
+                </div>
+            </div>
+
+            <!-- Rubika -->
+            <div class="section">
+                <h2 class="section-title">
+                    <span>💬</span>
+                    ارتباط در روبیکا
+                </h2>
+                <p style="margin-bottom: 12px; color: #4a5568;">
+                    برای سفارش و ارتباط مستقیم، به کانال روبیکای ما بپیوندید:
+                </p>
+                <a href="https://rubika.ir/joinc/DHFGHADG0TMJDSVUGOWYQOHSWKFTSUSV" target="_blank" rel="noopener" class="rubika-btn">
+                    🟢 عضویت در کانال روبیکا
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            © تولیدی کتونی غلامی — همه حقوق محفوظ است
+        </div>
+    </footer>
+
+</body>
+</html>
